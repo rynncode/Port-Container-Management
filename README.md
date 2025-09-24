@@ -20,3 +20,11 @@ Features the functions->
 [5] Load next ship – Pop the top container and load it onto the first ship in the queue.
 
 [0] Exit – End program.
+
+SCREENSHOTS OF PROGRAM >>
+
+<img width="952" height="897" alt="image" src="https://github.com/user-attachments/assets/11150f8b-3606-47a9-8e7a-8a47268b118f" />
+<img width="857" height="896" alt="image" src="https://github.com/user-attachments/assets/8d4c684d-4819-47b3-964e-a648c3984b3a" />
+<img width="715" height="895" alt="image" src="https://github.com/user-attachments/assets/2d67da98-b9f1-454c-bb5a-9a160da38363" />
+
+
